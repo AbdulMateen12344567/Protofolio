@@ -1,0 +1,84 @@
+/* Global Styles */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Container for consistent spacing */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #222;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+/* Navigation Menu */
+nav {
+    background-color: #444;
+    overflow: hidden;
+}
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+nav ul li {
+    float: left;
+}
+nav ul li a {
+    display: block;
+    padding: 14px 20px;
+    color: #fff;
+    text-decoration: none;
+}
+nav ul li a:hover {
+    background-color: #333;
+}
+nav::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Float image and text side by side */
+.float-left {
+    float: left;
+    margin: 10px;
+}
+.float-right {
+    float: right;
+    margin: 10px;
+}
+.clear {
+    clear: both;
+}
+
+/* Image Gallery */
+.gallery {
+    margin: 20px 0;
+}
+.gallery img {
+    width: 30%;
+    margin: 1.5%;
+    float: left;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+}
+.gallery::after {
+    content: "";
+    display: table;
+    clear: both;
+}

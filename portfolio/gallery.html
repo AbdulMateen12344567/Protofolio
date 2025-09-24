@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Gallery</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(to bottom, lightblue, lightpink, lightyellow);
+        }
+        
+        header {
+            background: red;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .content {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .card {
+            background: purple;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+            text-align: center;
+        }
+        
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+        
+        .gallery img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+    </style>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Photo Collection</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="hobbies.html">Hobbies</a>
+            <a href="skills.html">Skills</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <div class="content">
+        <div class="card">
+            <h2>My Memories</h2>
+            <div class="gallery">
+                <img src="../images/img1.jpg" alt="Gallery image 1">
+                <img src="../images/img2.jpg" alt="Gallery image 2">
+                <img src="../images/img3.jpg" alt="Gallery image 3">
+                <img src="../images/img4.jpg" alt="Gallery image 4">
+                <img src="../images/img5.jpg" alt="Gallery image 5">
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
